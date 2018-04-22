@@ -114,3 +114,5 @@ The key and value are stored in a KeyValue object that is a union of two ``std::
 algorithm. Using a unions allows us to write to the ``std::pair<Key, Value>`` member without the need for constantly doing ``const_cast<Key&>(key) = k``, but also allow
 the  ``tree23<Key,Value>``'s iterators to return ``pair<const Key, Value>`` references, again without the need to use explicit ``const_cast<>`` throughout the code.
 
+See the comments in the code for more implementation details.
+
